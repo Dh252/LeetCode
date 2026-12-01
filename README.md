@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/Dh252/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0733-flood-fill](https://github.com/Dh252/LeetCode/tree/master/0733-flood-fill) |
 | [1514-path-with-maximum-probability](https://github.com/Dh252/LeetCode/tree/master/1514-path-with-maximum-probability) |
+| [1901-find-a-peak-element-ii](https://github.com/Dh252/LeetCode/tree/master/1901-find-a-peak-element-ii) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Dh252/LeetCode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Hash Table
 |  |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Dh252/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
+| [1901-find-a-peak-element-ii](https://github.com/Dh252/LeetCode/tree/master/1901-find-a-peak-element-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -162,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/Dh252/LeetCode/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/Dh252/LeetCode/tree/master/0733-flood-fill) |
+| [1901-find-a-peak-element-ii](https://github.com/Dh252/LeetCode/tree/master/1901-find-a-peak-element-ii) |
 ## Graph Theory
 |  |
 | ------- |
