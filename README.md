@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/Dh252/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0041-first-missing-positive](https://github.com/Dh252/LeetCode/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/Dh252/LeetCode/tree/master/0042-trapping-rain-water) |
+| [0049-group-anagrams](https://github.com/Dh252/LeetCode/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Dh252/LeetCode/tree/master/0056-merge-intervals) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Dh252/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/Dh252/LeetCode/tree/master/0198-house-robber) |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0041-first-missing-positive](https://github.com/Dh252/LeetCode/tree/master/0041-first-missing-positive) |
+| [0049-group-anagrams](https://github.com/Dh252/LeetCode/tree/master/0049-group-anagrams) |
 | [0347-top-k-frequent-elements](https://github.com/Dh252/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0781-rabbits-in-forest](https://github.com/Dh252/LeetCode/tree/master/0781-rabbits-in-forest) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Dh252/LeetCode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
@@ -68,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Dh252/LeetCode/tree/master/0049-group-anagrams) |
 | [1447-simplified-fractions](https://github.com/Dh252/LeetCode/tree/master/1447-simplified-fractions) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Dh252/LeetCode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 ## Number Theory
@@ -126,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Dh252/LeetCode/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Dh252/LeetCode/tree/master/0056-merge-intervals) |
 | [0347-top-k-frequent-elements](https://github.com/Dh252/LeetCode/tree/master/0347-top-k-frequent-elements) |
 ## Heap (Priority Queue)
