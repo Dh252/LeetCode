@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Dh252/LeetCode/tree/master/0002-add-two-numbers) |
 | [0070-climbing-stairs](https://github.com/Dh252/LeetCode/tree/master/0070-climbing-stairs) |
+| [0781-rabbits-in-forest](https://github.com/Dh252/LeetCode/tree/master/0781-rabbits-in-forest) |
 | [1447-simplified-fractions](https://github.com/Dh252/LeetCode/tree/master/1447-simplified-fractions) |
 ## Recursion
 |  |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Dh252/LeetCode/tree/master/0200-number-of-islands) |
 | [0347-top-k-frequent-elements](https://github.com/Dh252/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0733-flood-fill](https://github.com/Dh252/LeetCode/tree/master/0733-flood-fill) |
+| [0781-rabbits-in-forest](https://github.com/Dh252/LeetCode/tree/master/0781-rabbits-in-forest) |
 | [1514-path-with-maximum-probability](https://github.com/Dh252/LeetCode/tree/master/1514-path-with-maximum-probability) |
 | [1901-find-a-peak-element-ii](https://github.com/Dh252/LeetCode/tree/master/1901-find-a-peak-element-ii) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Dh252/LeetCode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
@@ -39,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0041-first-missing-positive](https://github.com/Dh252/LeetCode/tree/master/0041-first-missing-positive) |
 | [0347-top-k-frequent-elements](https://github.com/Dh252/LeetCode/tree/master/0347-top-k-frequent-elements) |
+| [0781-rabbits-in-forest](https://github.com/Dh252/LeetCode/tree/master/0781-rabbits-in-forest) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Dh252/LeetCode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Two Pointers
 |  |
@@ -222,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0781-rabbits-in-forest](https://github.com/Dh252/LeetCode/tree/master/0781-rabbits-in-forest) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Dh252/LeetCode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 ## Bracket Sequences
 |  |
