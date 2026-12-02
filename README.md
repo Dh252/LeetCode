@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Dh252/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/Dh252/LeetCode/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/Dh252/LeetCode/tree/master/0049-group-anagrams) |
+| [0051-n-queens](https://github.com/Dh252/LeetCode/tree/master/0051-n-queens) |
 | [0056-merge-intervals](https://github.com/Dh252/LeetCode/tree/master/0056-merge-intervals) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Dh252/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/Dh252/LeetCode/tree/master/0198-house-robber) |
@@ -254,10 +255,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0046-permutations](https://github.com/Dh252/LeetCode/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/Dh252/LeetCode/tree/master/0051-n-queens) |
 | [0089-gray-code](https://github.com/Dh252/LeetCode/tree/master/0089-gray-code) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0089-gray-code](https://github.com/Dh252/LeetCode/tree/master/0089-gray-code) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/Dh252/LeetCode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
 ![LeetCode Stats](https://leetcard.jacoblin.cool/Dhana_lakshmi_2006?theme=catppuccinMocha&font=Varta)
