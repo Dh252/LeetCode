@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/Dh252/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Dh252/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/Dh252/LeetCode/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/Dh252/LeetCode/tree/master/0140-word-break-ii) |
 | [0198-house-robber](https://github.com/Dh252/LeetCode/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Dh252/LeetCode/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/Dh252/LeetCode/tree/master/0322-coin-change) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/Dh252/LeetCode/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/Dh252/LeetCode/tree/master/0049-group-anagrams) |
 | [0139-word-break](https://github.com/Dh252/LeetCode/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/Dh252/LeetCode/tree/master/0140-word-break-ii) |
 | [0146-lru-cache](https://github.com/Dh252/LeetCode/tree/master/0146-lru-cache) |
 | [0347-top-k-frequent-elements](https://github.com/Dh252/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0781-rabbits-in-forest](https://github.com/Dh252/LeetCode/tree/master/0781-rabbits-in-forest) |
@@ -67,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Dh252/LeetCode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Dh252/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/Dh252/LeetCode/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/Dh252/LeetCode/tree/master/0140-word-break-ii) |
 | [0198-house-robber](https://github.com/Dh252/LeetCode/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/Dh252/LeetCode/tree/master/0322-coin-change) |
 ## Stack
@@ -89,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Dh252/LeetCode/tree/master/0049-group-anagrams) |
 | [0065-valid-number](https://github.com/Dh252/LeetCode/tree/master/0065-valid-number) |
 | [0139-word-break](https://github.com/Dh252/LeetCode/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/Dh252/LeetCode/tree/master/0140-word-break-ii) |
 | [0551-student-attendance-record-i](https://github.com/Dh252/LeetCode/tree/master/0551-student-attendance-record-i) |
 | [1447-simplified-fractions](https://github.com/Dh252/LeetCode/tree/master/1447-simplified-fractions) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Dh252/LeetCode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
@@ -232,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/Dh252/LeetCode/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/Dh252/LeetCode/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/Dh252/LeetCode/tree/master/0140-word-break-ii) |
 ## Quicksort
 |  |
 | ------- |
@@ -283,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/Dh252/LeetCode/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/Dh252/LeetCode/tree/master/0052-n-queens-ii) |
 | [0089-gray-code](https://github.com/Dh252/LeetCode/tree/master/0089-gray-code) |
+| [0140-word-break-ii](https://github.com/Dh252/LeetCode/tree/master/0140-word-break-ii) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -312,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/Dh252/LeetCode/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/Dh252/LeetCode/tree/master/0140-word-break-ii) |
 ## Brute-Force Search
 |  |
 | ------- |
