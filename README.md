@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/Dh252/LeetCode/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Dh252/LeetCode/tree/master/0200-number-of-islands) |
 | [0347-top-k-frequent-elements](https://github.com/Dh252/LeetCode/tree/master/0347-top-k-frequent-elements) |
+| [0724-find-pivot-index](https://github.com/Dh252/LeetCode/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/Dh252/LeetCode/tree/master/0733-flood-fill) |
 | [0781-rabbits-in-forest](https://github.com/Dh252/LeetCode/tree/master/0781-rabbits-in-forest) |
 | [1514-path-with-maximum-probability](https://github.com/Dh252/LeetCode/tree/master/1514-path-with-maximum-probability) |
@@ -267,5 +268,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0051-n-queens](https://github.com/Dh252/LeetCode/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/Dh252/LeetCode/tree/master/0052-n-queens-ii) |
+## Prefix Sum
+|  |
+| ------- |
+| [0724-find-pivot-index](https://github.com/Dh252/LeetCode/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->
 ![LeetCode Stats](https://leetcard.jacoblin.cool/Dhana_lakshmi_2006?theme=catppuccinMocha&font=Varta)
