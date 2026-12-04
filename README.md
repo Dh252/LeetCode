@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0065-valid-number](https://github.com/Dh252/LeetCode/tree/master/0065-valid-number) |
 | [0139-word-break](https://github.com/Dh252/LeetCode/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Dh252/LeetCode/tree/master/0140-word-break-ii) |
+| [0420-strong-password-checker](https://github.com/Dh252/LeetCode/tree/master/0420-strong-password-checker) |
 | [0551-student-attendance-record-i](https://github.com/Dh252/LeetCode/tree/master/0551-student-attendance-record-i) |
 | [1447-simplified-fractions](https://github.com/Dh252/LeetCode/tree/master/1447-simplified-fractions) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Dh252/LeetCode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Dh252/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0407-trapping-rain-water-ii](https://github.com/Dh252/LeetCode/tree/master/0407-trapping-rain-water-ii) |
+| [0420-strong-password-checker](https://github.com/Dh252/LeetCode/tree/master/0420-strong-password-checker) |
 | [0743-network-delay-time](https://github.com/Dh252/LeetCode/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/Dh252/LeetCode/tree/master/1514-path-with-maximum-probability) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Dh252/LeetCode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
@@ -271,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0420-strong-password-checker](https://github.com/Dh252/LeetCode/tree/master/0420-strong-password-checker) |
 | [0781-rabbits-in-forest](https://github.com/Dh252/LeetCode/tree/master/0781-rabbits-in-forest) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Dh252/LeetCode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 ## Bracket Sequences
