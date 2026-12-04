@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Dh252/LeetCode/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/Dh252/LeetCode/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Dh252/LeetCode/tree/master/0347-top-k-frequent-elements) |
+| [0682-baseball-game](https://github.com/Dh252/LeetCode/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/Dh252/LeetCode/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/Dh252/LeetCode/tree/master/0733-flood-fill) |
 | [0781-rabbits-in-forest](https://github.com/Dh252/LeetCode/tree/master/0781-rabbits-in-forest) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/Dh252/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Dh252/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0232-implement-queue-using-stacks](https://github.com/Dh252/LeetCode/tree/master/0232-implement-queue-using-stacks) |
+| [0682-baseball-game](https://github.com/Dh252/LeetCode/tree/master/0682-baseball-game) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Dh252/LeetCode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 ## Monotonic Stack
 |  |
@@ -236,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/Dh252/LeetCode/tree/master/0682-baseball-game) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Dh252/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Dh252/LeetCode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Doubly-Linked List
