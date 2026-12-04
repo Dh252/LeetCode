@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/Dh252/LeetCode/tree/master/0049-group-anagrams) |
 | [0065-valid-number](https://github.com/Dh252/LeetCode/tree/master/0065-valid-number) |
+| [0551-student-attendance-record-i](https://github.com/Dh252/LeetCode/tree/master/0551-student-attendance-record-i) |
 | [1447-simplified-fractions](https://github.com/Dh252/LeetCode/tree/master/1447-simplified-fractions) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Dh252/LeetCode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Dh252/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
